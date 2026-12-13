@@ -815,6 +815,9 @@ input[type=number] {
     }
 }
 @media only screen and (max-width: 360px) {
+    footer li {
+	    font-size: 12px;
+    }
     .number-line-10 {
 	    font-size: 11px;
 	    word-spacing: 11px;
@@ -827,11 +830,6 @@ input[type=number] {
     }
 	#output1 {
         padding: 5px 0;
-    }
-}
-@media only screen and (max-width: 350px) {
-    footer li {
-	    font-size: 12px;
     }
 }
 @media only screen and (max-width: 340px) {
