@@ -675,9 +675,6 @@ input[type=number] {
     #nav-accordion {
         flex-basis: 90%;
     }
-    #nav-accordion ul {
-        margin: 0 0 0 5%;
-    }
 }
 @media only screen and (min-width: 901px) {
     .number-line-more {
@@ -731,9 +728,6 @@ input[type=number] {
     }
     #nav-accordion {
         flex-basis: 84%;
-    }
-    #nav-accordion ul {
-        margin: 0 0 0 7%;
     }
     .shape-border {
 	    width: 35%;
