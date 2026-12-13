@@ -829,6 +829,11 @@ input[type=number] {
         padding: 5px 0;
     }
 }
+@media only screen and (max-width: 350px) {
+    footer li {
+	    font-size: 12px;
+    }
+}
 @media only screen and (max-width: 340px) {
     #number-line-20 {
 	    font-size: 8px;
@@ -837,9 +842,6 @@ input[type=number] {
 	nav li {
        font-size: 12px;
 	}
-	footer li {
-	    font-size: 12px;
-    }
 }
 @media only screen and (min-width: 341px) and (max-width: 367px) {
 	centerDoc {
