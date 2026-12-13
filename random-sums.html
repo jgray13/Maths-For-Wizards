@@ -4,10 +4,10 @@
 <title>Random Sums</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="maths-for-toby.css" rel="stylesheet" type="text/css">
-<link href="maths-for-toby-mbl.css" media="screen and (max-device-width: 550px)"  rel="stylesheet" type="text/css">
-<link rel="stylesheet" media="screen and (min-device-width: 551px) and (max-device-width: 768px)" href="maths-for-toby-768.css"> <!-- mobile landscape, small tablet portrait -->
-<link rel="stylesheet" media="screen and (min-device-width: 769px) and (max-device-width: 1113px)" href="maths-for-toby-1113.css"> <!-- tablet -->
+<link href="css/maths.css" rel="stylesheet" type="text/css">
+<link href="css/maths-mbl.css" media="screen and (max-device-width: 550px)"  rel="stylesheet" type="text/css">
+<link rel="stylesheet" media="screen and (min-device-width: 551px) and (max-device-width: 768px)" href="css/maths-768.css"> <!-- mobile landscape, small tablet portrait -->
+<link rel="stylesheet" media="screen and (min-device-width: 769px) and (max-device-width: 1113px)" href="css/maths-1113.css"> <!-- tablet -->
 <script src="https://kit.fontawesome.com/3db8dae54f.js" crossorigin="anonymous"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.js"></script>
 </head>
@@ -18,12 +18,12 @@
 <main>
 <form name="randomsums" id="randomsums">
 <h1>Random Sums</h1>
-<h4>Click the button to display random numbers ...</h4>
-<h4>Enter the answer in the box!</h4>
+<p>Click the button to display random number...</p>
+<p>Enter the answer in the box!</p>
 <div class="random-sums-main">
 
 <div class="random-sum-container-yellow">
-<h3>Addition</h3>
+<h5>Addition</h5>
 <div class="random-sum">
 
 <div class="random-boxes" id="random-box-one">
@@ -62,7 +62,7 @@
 
 <!-- minus sum -->
 <div class="random-sum-container-red">
-<h3>Subtraction</h3>
+<h5>Subtraction</h5>
 <div class="random-sum">
 
 <div class="random-boxes" id="random-box-three">
@@ -100,7 +100,7 @@
 
 <!--multiplication sum -->
 <div class="random-sum-container-yellow">
-<h3>Multiplication</h3>
+<h5>Multiplication</h5>
 <div class="random-sum">
 
 <div class="random-boxes" id="random-box-five">
@@ -151,6 +151,6 @@ $(function(){
   $("#footer-placeholder").load("footer.html");
 });
 </script>
-<script src="randomSumsNew.js"></script>
+<script src="js/randomSumsNew.js"></script>
 </body>
 </html>
