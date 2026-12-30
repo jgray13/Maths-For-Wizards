@@ -183,28 +183,30 @@ input[type=number] {
     padding: 0;
 }
 .sums-main {
-	width: 65%;
+	width: 75%;
 	margin: 0 auto;
 }
 .addition-sum {
-	margin: 10px 3% 10px 12%;
+	margin: 10px 0 10px 10%;
 	font-size: 21px;
-	width: 85%;
 }
 .numboxes {
 	padding: 13px 0;
-	flex-basis: 15%;
-	height: 20px;
+/*	flex-basis: 15%;*/
+	height: 25px;
+	width: 55px;
 }
 .operator {	
 	padding: 14px 0;
-	flex-basis: 14%;
-	font-size: 23px;
-		height: 18px;
+/*	flex-basis: 14%;*/
+	font-size: 25px;
+	height: 25px;
+	width: 55px;
 }
 .ansboxes {
-	height: 38px;
+	height: 45px;
 	padding: 4px 0;
+	width: 55px
 }
 .tick {
 	height: 10px;
@@ -238,10 +240,6 @@ input[type=number] {
     height: 0;
     width: 0;
     display: block;
-}
-input[type=number] {
-    width: 36px;
-    height: 37px;
 }
 /*  number lines  */
 #number-line-form input[type=number] {
@@ -324,7 +322,7 @@ input[type=number] {
 #hundred-board-form input[type=number] {
     font-size: 16px;
     padding: 0;
-	height: 33px;
+	height: 35px;
 }
 #hundred-board {
 	width: 65%;
@@ -344,6 +342,9 @@ input[type=number] {
 .rnl-button {
     padding: 5px 15px;
 	font-size: 14px;
+}
+.random-sum-container-yellow button, .random-sum-container-red button {
+	margin: 10px 0;
 }
 #hundred-board-form h1 {
     margin-bottom: 25px;
@@ -393,8 +394,10 @@ input[type=number] {
 	padding: 0;
 }
 .minus-operator {
-	padding: 3px 0 24px;
+	padding: 3px 0 0;
 	font-size: 21px;
+	height: 48px;
+	width: 55px;
 }
 #myFormMinus20 input[type=number] {
 	font-size: 21px;
@@ -405,10 +408,12 @@ input[type=number] {
     font-size: 17px;
 }
 .rnl-ansboxes {
-    height: 45px;
+    height: 50px;
+	width: 70px;
 }
 .rnl-num {
-	height: 45px;
+	height: 50px;
+	width: 70px;
 }
 .rnl-operator {
 	font-size: 12px;
@@ -432,6 +437,9 @@ input[type=number] {
     flex-basis: 10%;
 	    align-items: flex-start;
     padding: 0;
+}
+.counting-input p {
+    display: none;
 }
 .f-pair {
     margin: 0 14px;
@@ -457,8 +465,8 @@ input[type=number] {
     font-size: 16px;
     font-weight: bold;
     padding: 0 4px;
-	width: 18px;
-    height: 30px;
+	width: 35px;
+    height: 39px;
 }
 .ansboxes-in2s {
 	flex-basis: 10%;
@@ -532,7 +540,7 @@ input[type=number] {
 	margin: 0 3% 0 0;
     border-left: 35px solid transparent;
     border-right: 35px solid transparent;
-    border-bottom: 70px solid purple;	
+    border-bottom: 70px solid cyan;	
 }
 #heart {
     width: 55px;
@@ -573,8 +581,8 @@ input[type=number] {
 }
 /* dice */
 #container-dice {
-	height: 352px;
-	padding: 20px 0;
+	padding: 20px 0 50px;
+	width: 90%;
 }
 #flx1 {
 	flex-basis: 55%;
@@ -591,7 +599,7 @@ input[type=number] {
 	height: 25px;
 }
 #output-container {
-    width: 90%;
+    width: 95%;
 	font-size: 21px;
 }
 #diceAnswer {
@@ -599,19 +607,23 @@ input[type=number] {
 	padding: 10px 0;
 }
 #output1 {
-	flex-basis: 13%;
+	height: 65px;
+	width: 65px;
 }
 #output2 {
-	flex-basis: 13%;
+	height: 65px;
+	width: 65px;
 }
 .operatorD {
-	flex-basis: 13%;
+	height: 65px;
+	width: 65px;
 }
 .operatorD p {
     margin: 0;
 }
 #answer {
-	flex-basis: 13%;
+	height: 65px;
+	width: 65px;
 }
 /* odd and even numbers */
 #odd-even-section {
@@ -629,10 +641,10 @@ input[type=number] {
 }
 /* media queries  */
 @media only screen and (min-width: 801px) {
-	centerDoc {
+	#centerDoc {
 		padding: 90px 0 650px;
 	}
-	footer{
+	footer {
 		height: 650px;
 	}
     #number-line-form input[type=number] {
@@ -664,6 +676,9 @@ input[type=number] {
 	#output-container {
     width: 83%;
     }
+	.sums-main {
+		width: 65%;
+	}
 }
 @media only screen and (min-width: 900px) {
     #hundred-board {
@@ -702,9 +717,9 @@ input[type=number] {
     }
 }
 @media only screen and (min-width: 1000px) {
-	.sums-main {
+/*	.sums-main {
 		width: 60%;
-	}
+	}*/
     .number-line-more {
         flex-basis: 65%;
     }
@@ -735,9 +750,9 @@ input[type=number] {
     .shape-section {
 	    width: 55%;
     }
-	#output-container {
+/*	#output-container {
         width: 70%;
-    }
+    }*/
 }
 @media only screen and (min-width: 1050px) {
     #hundred-board {

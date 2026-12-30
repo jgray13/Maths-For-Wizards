@@ -13,7 +13,8 @@ body {
     font-family: Helvetica, "sans-serif";
     font-size: 19px;
 	text-align: center;
-    color: #292929;
+/*    color: #292929;*/
+color: #fff;
 	line-height: 100%;
     margin: 0 auto;
 }
@@ -26,7 +27,8 @@ h1 {
 	font-size: 70px;
 	line-height: 90%;
 	font-weight: bold;
-	color: #292929;
+/*	color: #292929;*/
+color: #fff;
 	opacity: 0.9;
 	text-align: center;
 	width: 100%;
@@ -37,7 +39,8 @@ h2 {
 	font-family: "Harry-P", Helvetica, "sans-serif";
 	font-size: 33px;
 	font-weight: bold;
-	color: #292929;
+/*	color: #292929;*/
+color: #fff;
 	text-align: center;
 	width: 100%;
 	padding: 0;
@@ -52,12 +55,16 @@ nav h2 {
 	font-size: 55px;
 	margin: 40px 0 20px 20px;
 	color: #fff;
-} 
+}
+#index-container h2 {
+	color: #292929;
+}
 h3 {
 	font-family: Helvetica, "sans-serif";
 	font-size: 26px;
 	font-weight: bold;
-	color: #292929;
+/*	color: #292929;*/
+color: #fff;
 	padding: 0;
 	text-align: center;
 	margin: 20px auto;
@@ -66,7 +73,8 @@ h4 {
 	font-family: Helvetica, "sans-serif";
 	font-size: 22px;
 	font-weight: normal;
-	color: #292929;
+/*	color: #292929;*/
+color: #fff;
 	text-align: center;
 	margin: 10px auto;
 	line-height: 120%;
@@ -95,7 +103,8 @@ h5 {
 	font-family: Helvetica, "sans-serif";
 	font-size: 20px;
 	font-weight: normal;
-	color: #292929;
+/*	color: #292929;*/
+color: #fff;
 	text-align: center;
 	margin: 10px auto;
 }
@@ -138,16 +147,17 @@ ul {
 	position: relative;
     min-height: 100%;
 	z-index: 10;
-	width: 80%;
+	width: 70%;
 	margin: 0 auto;
 	padding: 150px 0 650px;
-	background-color: #fff;
+/*	background-color: #fff;*/
+background-color: #292929;
 }
 main {
 	position: relative;
 	min-height: 100%;
 	margin: 0 auto;
-	padding: 0 0 100px;
+	padding: 0;
 }
 #navigation {
 	position: relative;
@@ -451,7 +461,8 @@ footer a:hover {
     overflow: auto;
 }
 #index-main {
-	background-color: #fff;
+/*	background-color: #fff;*/
+background-color: #292929;
 	width: 100%;
 	margin: 0 auto;
 	overflow: auto;
@@ -524,22 +535,26 @@ footer a:hover {
 	width: 100%;
 	height: auto;
 	margin: 0 auto;
-	border: 3px solid #bbbbbb;
+	border: 3px solid #292929;
+	box-shadow: 0 4px 12px rgba(41, 41, 41, 1);
 }
 form {
 	width: 100%;
 	margin: 0 auto;
 	padding: 0;
-	background-color: #fff;
+/*	background-color: #fff;*/
+background-color: #292929;
 	overflow: auto;
 }
 input[type=number] {
     border: none;
-    background-color: #fff;
+/*    background-color: #fff;*/
+background-color: #292929;
     outline: none;
     width: 60px;/* ??? */
     text-align: center;
-    color: #292929;
+/*    color: #292929;*/
+color: #fff;
     padding: 5px 0;
     margin: 0 auto;
     text-align: center;
@@ -593,8 +608,9 @@ input[type=number]::-webkit-outer-spin-button {
 	width: 100%;
 }
 .sums-main {
-	width: 70%;
+	width: 75%;
 	margin: 20px auto;
+	padding-bottom: 50px;
 }
 .addition-sum {
 	display: flex;
@@ -612,11 +628,12 @@ input[type=number]::-webkit-outer-spin-button {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-basis: 15%;	
+/*	flex-basis: 15%;*/
 	border: 2px solid #bbbbbb;
 	text-align: center;
 	font-weight: bold;
 	height: 32px;
+	width: 75px;
 }
 .operator {	
 	margin: 0 auto;
@@ -624,11 +641,12 @@ input[type=number]::-webkit-outer-spin-button {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-basis: 14%;	
+/*	flex-basis: 14%;*/
 	border: 2px solid #bbbbbb;
 	text-align: center;
 	font-size: 35px;
-	height: 32px;	
+	height: 32px;
+	width: 75px;
 }
 .ansboxes {
 	margin: 0 auto;
@@ -636,17 +654,19 @@ input[type=number]::-webkit-outer-spin-button {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-basis: 14%;	
+/*	flex-basis: 14%;*/
 	border: 2px solid #bbbbbb;
 	font-weight: bold;
-	height: 72px;	
+	height: 72px;
+	width: 75px;
 }
 .tickboxes {
 	display: flex;
 	justify-content: center;
-	flex-basis: 10%;
-	margin: 0 auto;
+/*	flex-basis: 10%;*/
+	margin: 0 0 0 10px;
 	padding: 0;
+	width: 35px;
 }
 .tickcontainer {
 	margin: 0 auto;
@@ -827,6 +847,12 @@ input[type=number]::-webkit-outer-spin-button {
 	color: #000;
 }
 /* random numberlines */
+.random-sums-main h5 {
+	color: #292929;
+}
+.rnl-operator p {
+	color: #292929;
+}
 .rnl-button {
 	font-size: 16px;
 	background-color: #f4f4f4;
@@ -843,7 +869,7 @@ input[type=number]::-webkit-outer-spin-button {
 	align-items: center;
 	margin: 0 auto;
 	padding: 0;
-    width: 8%;
+    width: 50px;
 	align-self: flex-end;
 	font-size: 17px;
     font-weight: bold;
@@ -857,26 +883,31 @@ input[type=number]::-webkit-outer-spin-button {
 	text-align: center;
 	padding: 0;
 	width: 11%;
-	height: 80px;
-    background-color: #fff;
+	height: 70px;
+	width: 80px;
+ /*   background-color: #fff;*/
+ background-color: #292929;
 }
 .rnl-num {
 	display: flex;
 	justify-content: center;
 	align-items: center;
     width: 11%;
-	height: 80px;
+	height: 70px;
+	width: 80px;
 	margin: 0;
-	background-color: #fff;
+/*	background-color: #fff;*/
+background-color: #292929;
 }
 /* hundred board */
 #hundred-board-form input[type=number] {
     font-size: 23px;
     font-weight: bold;	
-    padding: 0;
+    padding: 0 0 4px 0;
     width: 100%;
 	height: 43px;
-    color: #000;
+ /*   color: #000;*/
+ color: #fff;
 }
 #hundred-board-form input[type=button] {
 	font-size: 17px;
@@ -887,6 +918,12 @@ input[type=number]::-webkit-outer-spin-button {
 	align-items: center;
 	margin: 20px auto;
 }
+#hundred-board-container {
+	width: 100%;
+	margin: 0 auto;
+	padding: 30px 0;
+	background-color: rgb(233, 11, 11, 0.7);
+	}
 #hundred-board {
 	display: flex;
 	flex-direction: row;
@@ -952,6 +989,9 @@ input[type=number]::-webkit-outer-spin-button {
     width: 20px;
     height: 20px;
 }
+/*.shape-radio-section {
+	color: #292929;
+}*/
 .shapes-container {
 	box-sizing: border-box;
 	display: flex;
@@ -1022,7 +1062,7 @@ input[type=number]::-webkit-outer-spin-button {
 #square {
     width: 150px;
     height: 150px;
-    background-color: lime;
+    background-color: darkorchid;
 }
 #rectangle {
     width: 250px;
@@ -1033,7 +1073,7 @@ input[type=number]::-webkit-outer-spin-button {
 #circle {
     width: 160px;
     height: 160px;
-    background-color: cyan;
+    background-color: lime;
     border-radius: 50%;
 }
 #triangle {
@@ -1041,7 +1081,7 @@ input[type=number]::-webkit-outer-spin-button {
     height: 0;
     border-left: 80px solid transparent;
     border-right: 80px solid transparent;
-    border-bottom: 160px solid darkorchid;	
+    border-bottom: 160px solid cyan;	
 }
 #heart {
     position: relative;
@@ -1133,7 +1173,7 @@ input[type=number]::-webkit-outer-spin-button {
 }
 /* random sums */
 .random-sum-container-yellow button, .random-sum-container-red button {
-	margin: 20px 0;
+	margin: 10px 0 10px 30px;
 }
 #randomsums input[type=submit] {
 	font-size: 17px;
@@ -1141,7 +1181,7 @@ input[type=number]::-webkit-outer-spin-button {
 .random-sums-main {
 	width: 80%;
 	margin: 20px auto;
-	padding-bottom: 30px;
+	padding-bottom: 50px;
 }
 .random-sum-container-yellow {
 	display: flex;
@@ -1172,7 +1212,7 @@ input[type=number]::-webkit-outer-spin-button {
 	justify-content: center;
 	align-items: center;
 	height: auto;
-	margin: 0 0 0 10%;
+	margin: 0 0 0 10px;
 	font-size: 30px;
     width: 90%;	
 }
@@ -1186,7 +1226,8 @@ input[type=number]::-webkit-outer-spin-button {
 	padding: 0;
 	width: 12%;
 	height: 80px;
-    background-color: #fff;
+ /*   background-color: #fff;*/
+ background-color: #292929;
 }
 .random-boxes p {
 	margin: 0;
@@ -1264,11 +1305,13 @@ input[type=number]::-webkit-outer-spin-button {
 	margin: 0 auto;
 	padding: 10px 0 40px;
 	display: flex;
-	flex-basis: 12%;	
+/*	flex-basis: 12%;*/
 	border: 2px solid #bbbbbb;
 	text-align: center;
 	font-size: 32px;
 	font-weight: bold;
+	height: 20px;
+	width: 75px;
 }
 /*number bonds from twenty*/
 #myFormMinus20 input[type=number] {
@@ -1277,7 +1320,8 @@ input[type=number]::-webkit-outer-spin-button {
 /*odd even - sorting */
 #odd-even-main {
 	margin: 0 auto;
-	background-color: #fff;
+/*	background-color: #fff;*/
+background-color: #292929;
 	width: 80%;
 	overflow: auto;
 }
@@ -1414,11 +1458,24 @@ input[type=number]::-webkit-outer-spin-button {
 #counting-in-2s input[type=number] {
 	font-size: 35px;
 	font-weight: bold;
-	padding: 0 5px;
+	padding: 15px 5px;
 }
 .footprints-and-in-2s {
 	margin: 10px auto 30px;
 	padding: 30px 0;
+	background-color: rgb(255, 255, 0, 0.8);
+}
+.footprints-and-in-2s-red {
+	margin: 10px auto 30px;
+	padding: 30px 0;
+	background-color: rgb(233, 11, 11, 0.7);;
+}
+.footprints-and-in-2s p {
+	color: #292929;
+	margin-top: 7px;
+}
+.footprints-and-in-2s-red p {
+	color: #292929;
 }
 .counting-container {
 	display: flex;
@@ -1486,13 +1543,13 @@ input[type=number]::-webkit-outer-spin-button {
     font-weight: bold;
 }
 .ansboxes-in2s {
-	margin: 0 auto;
+	margin: 0;
 	padding: 0;
 	display: flex;
 	justify-content: center;
 	align-items: center;
 	flex-basis: 14%;	
-	border: 2px solid #bbbbbb;
+/*	border: 2px solid #bbbbbb;*/
 	font-weight: bold;
 	height: 72px;	
 }
@@ -1531,7 +1588,8 @@ input[type=number]::-webkit-outer-spin-button {
 	width: 100%;
     margin: 0 auto;
 	overflow: auto;
-    background-color: #fff;
+ /*   background-color: #fff;*/
+ background-color: #292929;
 }
 #flx1 {
 	display: flex;
@@ -1551,8 +1609,8 @@ input[type=number]::-webkit-outer-spin-button {
 	width: 80%;
 	margin: 0 auto 50px;
 	background-color: rgb(255, 255, 0, 0.8);
-	padding: 30px 0;
-	height: 421px;
+	padding: 30px 0 50px;
+/*	height: 421px;*/
 }
 #outer {
 	display: flex;
@@ -1703,7 +1761,7 @@ input[type=number]::-webkit-outer-spin-button {
 	flex-wrap: nowrap;
 	justify-content: space-around;
 	align-content: center;
-	width: 65%;
+	width: 80%;
 	margin: 20px auto;
 	font-size: 30px;
 	font-weight: bold;
@@ -1712,23 +1770,29 @@ input[type=number]::-webkit-outer-spin-button {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-basis: 14%;
-	background-color: #fff;
+/*	flex-basis: 14%;*/
+	background-color: #292929;
+	height: 75px;
+	width: 75px;
 }
 #output2 {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-basis: 14%;
-	background-color: #fff;
+/*	flex-basis: 14%;*/
+	background-color: #292929;
+	height: 75px;
+	width: 75px;
 }
 .operatorD {
 	display: flex;
 	justify-content: center;
 	align-items: center;
 	text-align: center;
-	flex-basis: 14%;
-	background-color: #fff;
+/*	flex-basis: 14%;*/
+	background-color: #292929;
+	height: 75px;
+	width: 75px;
 }
 .operatorD p {
 	margin: 0;
@@ -1737,8 +1801,10 @@ input[type=number]::-webkit-outer-spin-button {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	flex-basis: 14%;
-	background-color: #fff;
+/*	flex-basis: 14%;*/
+	background-color: #292929;
+	height: 75px;
+	width: 75px;
 }
 #diceAnswer {
 	padding: 20px 0;
@@ -1787,8 +1853,9 @@ input[type=number]::-webkit-outer-spin-button {
 	width: 35%;
     justify-content: center;
     align-items: center;
-    border: 2px solid #bbbbbb;
-	background-color: #fff;
+/*    border: 2px solid #bbbbbb;*/
+/*	background-color: #fff;*/
+background-color: #292929;
 }
 #odd-even-main input[type=radio] {
     position: relative;
@@ -1873,7 +1940,7 @@ input[type=number]::-webkit-outer-spin-button {
         width: 80%;
     }
     #output-container {
-        width: 70%;
+        width: 85%;
     }
 }
 @media only screen and (min-width: 1231px) {
@@ -1966,9 +2033,9 @@ input[type=number]::-webkit-outer-spin-button {
         flex-basis: 71%;
         padding: 30px 16% 30px 13%;
     }
-    .random-sums-main {
+/*    .random-sums-main {
         width: 70%;
-    }
+    }*/
     #nav-accordion {
         flex-basis: 80%;
 	    margin: 0 10%;
@@ -1979,19 +2046,19 @@ input[type=number]::-webkit-outer-spin-button {
     #footer-nav-list-container {
         width: 80%;
     }
-    .sums-main {
+ /*   .sums-main {
         width: 66%;
-    }
+    }*/
 }
 @media only screen and (min-width: 1500px) {
     .sums-main {
-        width: 62%;
+        width: 70%;
     }
 }
 @media only screen and (min-width: 1600px) {
-	#centerDoc {
+/*	#centerDoc {
         width: 75%;
-    }
+    }*/
     #index-main {
         width: 75%;
     }
@@ -2009,13 +2076,13 @@ input[type=number]::-webkit-outer-spin-button {
         width: 60%;
     }
 	#output-container {
-    width: 57%;
+    width: 70%;
     }
 }
 @media only screen and (min-width: 1700px) {
-	#centerDoc {
-        width: 70%;
-    }
+/*	#centerDoc {
+        width: 65%;
+    }*/
     #index-main {
         width: 70%;
     }
@@ -2029,7 +2096,7 @@ input[type=number]::-webkit-outer-spin-button {
 }
 @media only screen and (min-width: 1800px) {
 	#centerDoc {
-        width: 67%;
+        width: 60%;
     }
     #index-main {
         width: 67%;
@@ -2042,7 +2109,7 @@ input[type=number]::-webkit-outer-spin-button {
         width: 67%;
     }
     .sums-main {
-        width: 58%;
+        width: 65%;
     }
 }
 @media only screen and (min-width: 1900px) {
@@ -2062,6 +2129,14 @@ input[type=number]::-webkit-outer-spin-button {
 		width: 18%;
 	}
 	#output-container {
-    width: 53%;
+    width: 65%;
     }
+	.sums-main {
+        width: 60%;
+    }
+	@media only screen and (min-width: 2100px) {
+		#output-container {
+			width: 55%;
+		}
+	}
 }

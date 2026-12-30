@@ -54,6 +54,7 @@ p {
  }
 #centerDoc {
     padding: 75px 0 930px;
+	width: 80%;
 }
 #nav-list h4 {
     font-size: 17px;
@@ -237,27 +238,29 @@ input[type=number] {
     padding: 0;
 }
 .sums-main {
-	width: 75%;
+	width: 85%;
 	margin: 0 auto;
 }
 .addition-sum {
-	margin: 10px 3% 10px 12%;
+	margin: 10px 0 10px 10%;
 	font-size: 18px;
-	width: 85%;
 }
 .numboxes {
 	padding: 10px 0;
-	flex-basis: 15%;
-	height: 20px;
+/*	flex-basis: 15%;*/
+	height: 25px;
+	width: 50px;
 }
 .operator {	
 	padding: 10px 0;
-	flex-basis: 14%;
+/*	flex-basis: 14%;*/
 	font-size: 20px;
-	height: 18px;
+	height: 25px;
+	width: 50px;
 }
 .ansboxes {
-	height: 38px;	
+	height: 45px;
+	width: 50px;
 }
 .tick {
 	height: 10px;
@@ -412,7 +415,7 @@ input[type=number] {
 #hundred-board-form input[type=number] {
     font-size: 14px;
     padding: 0;
-	height: 29px;
+	height: 31px;
 }
 #hundred-board {
 	width: 77%;
@@ -481,8 +484,10 @@ number bonds from ten*/
 	padding: 0;
 }
 .minus-operator {
-	padding: 0 0 19px;
+	padding: 3px 0 5px;
 	font-size: 19px;
+	height: 37px;
+	width: 50px;
 }
 #myFormMinus20 input[type=number] {
 	font-size: 18px;
@@ -497,10 +502,12 @@ number bonds from ten*/
     font-size: 17px;
 }
 .rnl-ansboxes {
-    height: 45px;
+    height: 50px;
+	width: 60px;
 }
 .rnl-num {
-	height: 45px;
+	height: 50px;
+	width: 60px;
 }
 .rnl-operator {
 	font-size: 12px;
@@ -524,6 +531,9 @@ number bonds from ten*/
     flex-basis: 10%;
 	align-items: flex-start;
     padding: 0;
+}
+.counting-input p {
+    display: none;
 }
 .f-pair {
     margin: 0 8px;
@@ -629,7 +639,7 @@ number bonds from ten*/
 	margin: 0 5% 0 0;
     border-left: 35px solid transparent;
     border-right: 35px solid transparent;
-    border-bottom: 70px solid purple;	
+    border-bottom: 70px solid cyan;	
 }
 #heart {
     width: 55px;
@@ -671,11 +681,13 @@ number bonds from ten*/
 /* dice */
 #container-dice {
     width: 90%;
-    padding: 20px 0;
-	height: 285px;
+    padding: 20px 0 50px;
 }
 .rnl-button {
 	font-size: 12px;
+}
+.random-sum-container-yellow button, .random-sum-container-red button {
+	margin: 10px 0;
 }
 #flx1 {
 	flex-basis: 58%;
@@ -700,19 +712,23 @@ number bonds from ten*/
 	padding: 6px 0;
 }
 #output1 {
-	flex-basis: 13%;
+	height: 55px;
+	width: 55px;
 }
 #output2 {
-	flex-basis: 13%;
+	height: 55px;
+	width: 55px;
 }
 .operatorD {
-	flex-basis: 13%;
+	height: 55px;
+	width: 55px;
 }
 .operatorD p {
     margin: 0;
 }
 #answer {
-	flex-basis: 13%;
+	height: 55px;
+	width: 55px;
 }
 /* odd and even numbers */
 #odd-even-section {
@@ -746,9 +762,9 @@ number bonds from ten*/
     }
 }
 @media only screen and (min-width: 600px) {
-    .addition-sum {
+/*    .addition-sum {
     	margin: 10px 10%;
-    }
+    }*/
     #hundred-board {
 	    width: 71%;
     }
@@ -810,7 +826,7 @@ number bonds from ten*/
 }
 @media only screen and (min-width: 650px) {
     .sums-main {
-        width: 70%;
+        width: 80%;
 	}
     #hundred-board {
 	    width: 67%;
@@ -875,6 +891,9 @@ number bonds from ten*/
     }
 	#diceAnswer {
     padding: 9px 0;
+    }
+	#centerDoc {
+	    width: 75%;
 }
 }
 @media only screen and (min-width: 740px) {
