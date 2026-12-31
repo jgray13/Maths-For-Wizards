@@ -1,6 +1,6 @@
-html {
+/*html {
     background-image: url("../images/flash-54.jpg");
-}
+}*/
 body {
     font-size: 16px;
 }
@@ -11,6 +11,9 @@ h1 {
 h2 {
 	font-size: 28px;
 	margin: 15px auto;
+}
+#index-home h2 {
+	font-size: 35px;
 }
 nav h2 {	
 	display: inline-block;
@@ -197,10 +200,13 @@ footer li {
 #index-main {
 	width: 100%;
 }
+#index-main p {
+	width: 100%;
+}
 .index-tile {
     padding: 0 0 10px;
-    flex-basis: 29%;
-    margin: 0 1%;
+    flex-basis: 80%;
+    margin: 0 10%;
 }
 /* sums to ten */
 .myForm input[type=number] {
@@ -892,6 +898,7 @@ input[type=number] {
 		height: 930px;
 	}
 }
+
 @media only screen and (min-width: 330px) {
     html {
         background-image: url("../images/flash-50.jpg");
