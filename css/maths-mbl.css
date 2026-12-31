@@ -807,7 +807,7 @@ input[type=number] {
     .shape-answers {
 	    flex-basis: 25%;
     }
-
+}
 @media only screen and (max-width: 370px) {
 /*    .addition-sum {
         margin: 10px 1% 10px 4%;
@@ -875,7 +875,7 @@ input[type=number] {
     }
 }
 @media only screen and (max-width: 345px) {
-		.rnl-ansboxes {
+	.rnl-ansboxes {
         height: 28px;
 	    width: 38px;
     }
@@ -1006,9 +1006,9 @@ input[type=number] {
 	#nav-list-outer {
 		width: 90%;
 	}
-/*    .sums-main {
-        width: 90%;
-    }*/
+    .sums-main {
+        width: 95%;
+    }
     #myForm input[type=number] {
 	    padding-left: 10px;
     }
@@ -1075,7 +1075,10 @@ input[type=number] {
     }
 	.rnl-operator p {
 	font-size: 9px;
-}
+    }
+/*	.sums-main {
+	width: 95%;
+    }*/
 }
 @media only screen and (min-width: 440px) {
     #myForm input[type=number] {

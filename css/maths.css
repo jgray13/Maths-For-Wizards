@@ -1950,7 +1950,7 @@ background-color: #292929;
 }
 @media only screen and (min-width: 1231px) {
 	#odd-even-num {
-		padding: 25px 10px;;
+		padding: 25px 10px;
 	}
 }
 @media only screen and (min-width: 1114px) and (max-device-width: 1270px) {
@@ -2139,9 +2139,9 @@ background-color: #292929;
 	.sums-main {
         width: 60%;
     }
-	@media only screen and (min-width: 2100px) {
-		#output-container {
-			width: 55%;
-		}
+}
+@media only screen and (min-width: 2100px) {
+	#output-container {
+		width: 55%;
 	}
 }
