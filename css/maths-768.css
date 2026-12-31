@@ -736,7 +736,7 @@ number bonds from ten*/
 /* odd and even numbers */
 #odd-even-section {
 	margin: 20px auto 100px;
-	padding: 20px 0 50px;
+	padding: 20px 0;
 }
 .oddEvenButton {
 	font-size: 13px;

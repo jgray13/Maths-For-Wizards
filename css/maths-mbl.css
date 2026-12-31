@@ -63,7 +63,7 @@ p {
 	width: 80%;
 }
 #centerDoc {
-	padding: 75px 0 930px;
+	padding: 75px 0 850px;
 	width: 80%
 }
 nav {
@@ -476,9 +476,9 @@ input[type=number] {
     height: 50px;
 }
 /*   2d shapes  */
-#shapes2d {
+/*#shapes2d {
 	padding-bottom: 30px;
-}
+}*/
 #shapes2d input[type=radio] {
 	top: 2px;
 	margin: 5px auto;
@@ -785,9 +785,8 @@ input[type=number] {
 }
 /* odd and even numbers */
 #odd-even-section {
-	width: 90%;
 	margin: 20px auto 100px;
-	padding: 20px 0 50px;
+	padding: 20px 0;
 }
 .oddEvenButton {
 	font-size: 11px;
@@ -804,6 +803,11 @@ input[type=number] {
     height: 10px;
 }
 /* media queries */
+@media only screen and (max-width: 320px) {
+    .shape-answers {
+	    flex-basis: 25%;
+    }
+
 @media only screen and (max-width: 370px) {
 /*    .addition-sum {
         margin: 10px 1% 10px 4%;
