@@ -2144,4 +2144,7 @@ background-color: #292929;
 	#output-container {
 		width: 55%;
 	}
+	.sums-main {
+        width: 50%;
+    }
 }

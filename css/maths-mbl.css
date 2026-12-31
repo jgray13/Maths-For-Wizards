@@ -961,6 +961,22 @@ input[type=number] {
     #nav-section-more {
 	margin-left: 20px;
     }
+	.numboxes {
+	height: 25px;
+	width: 40px;
+    }
+    .operator {	
+	height: 25px;
+	width: 40px;
+    }
+    .ansboxes {
+	height: 45px;
+	width: 40px;
+    }
+	.minus-operator {
+		height: 42px;
+		width: 40px;
+    }
 }
 @media only screen and (min-width: 370px) {
     #myForm input[type=number] {
@@ -1047,22 +1063,6 @@ input[type=number] {
     }
     #odd-even-num {
 	    width: 35%;
-    }
-	.numboxes {
-	height: 25px;
-	width: 40px;
-    }
-    .operator {	
-	height: 25px;
-	width: 40px;
-    }
-    .ansboxes {
-	height: 45px;
-	width: 40px;
-    }
-	.minus-operator {
-		height: 42px;
-		width: 40px;
     }
 }
 @media only screen and (min-width: 420px) {
