@@ -684,7 +684,7 @@ input[type=number] {
     width: 83%;
     }
 	.sums-main {
-		width: 65%;
+		width: 75%;
 	}
 }
 @media only screen and (min-width: 900px) {
@@ -705,6 +705,9 @@ input[type=number] {
     .number-line-two-more {
         flex-basis: 80%;
     }
+	.sums-main {
+		width: 70%;
+	}
 }
 @media only screen and (min-width: 950px) {
     .counting-container {
@@ -722,11 +725,14 @@ input[type=number] {
     #output-container {
         width: 77%;
     }
+	.sums-main {
+		width: 65%;
+	}
 }
 @media only screen and (min-width: 1000px) {
-/*	.sums-main {
+	.sums-main {
 		width: 60%;
-	}*/
+	}
     .number-line-more {
         flex-basis: 65%;
     }
