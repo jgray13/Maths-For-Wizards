@@ -245,7 +245,7 @@ footer li {
 	margin: 0 auto;
 }
 .addition-sum {
-	margin: 10px 3% 10px;
+	margin: 10px 0 10px;
 	width: 100%;
 	font-size: 15px;
 }
@@ -492,7 +492,7 @@ input[type=number] {
 	width: 100%;
 }
 .shape-section {
-	width: 90%;
+	width: 100%;
 	margin: 0 auto;
 	padding: 20px 0;
 }
@@ -1064,6 +1064,9 @@ input[type=number] {
 	}
 	.sums-main {
 		width: 90%;
+	}
+	.addition-sum {
+		margin-left: 10px;
 	}
 }
 @media only screen and (min-width: 430px) {

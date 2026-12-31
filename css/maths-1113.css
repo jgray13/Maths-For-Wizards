@@ -503,7 +503,7 @@ input[type=number] {
 	width: 100%;
 }
 .shape-section {
-	width: 65%;
+	width: 90%;
 	margin: 0 auto;
 	padding: 20px 0;
 }
@@ -512,7 +512,7 @@ input[type=number] {
 	padding: 0;
 }
 .shape-border {
-	width: 40%;
+	width: 50%;
     border-bottom: 1px solid #bbbbbb;
 }
 .image-container {
@@ -637,9 +637,6 @@ input[type=number] {
 	font-size: 20px;
 	padding: 15px 0;
 }
-.shape-answers {
-	flex-basis: 15%;
-}
 #odd-even-main input[type=radio] {
     top: 1px;
     margin: 5px;
@@ -761,7 +758,7 @@ input[type=number] {
 	    width: 35%;
     }
     .shape-section {
-	    width: 55%;
+	    width: 85%;
     }
 /*	#output-container {
         width: 70%;
