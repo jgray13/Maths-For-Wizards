@@ -250,26 +250,29 @@ footer li {
 	font-size: 15px;
 }
 .numboxes {
-	padding: 10px 0;
+	padding: 8px 0;
 /*	flex-basis: 15%;*/
-	height: 22px;
+	height: 20px;
 	width: 35px;
+	margin: 0 3px;
 }
 .operator {	
-	padding: 10px 0;
+	padding: 8px 0;
 /*	flex-basis: 14%;*/
 	font-size: 18px;
-	height: 22px;
+	height: 20px;
 	width: 35px;
+	margin: 0 3px;
 }
 .ansboxes {
-	height: 43px;
+	height: 36px;
 	font-size: 22px;
 	width: 35px;
+	margin: 0 3px;
 }
 .tickboxes {
 	width: 20px;
-	margin: 0 0 0 5px;
+	margin: 0 0 0 8px;
 }
 .tick {
 	height: 9px;
@@ -306,7 +309,7 @@ footer li {
 }
 input[type=number] {
     width: 27px;
-    height: 28px;
+    height: 25px;
 }
 #number-line-form input[type=number] {
     font-size: 9px;
@@ -961,7 +964,7 @@ input[type=number] {
     #nav-section-more {
 	margin-left: 20px;
     }
-	.numboxes {
+/*	.numboxes {
 	height: 25px;
 	width: 40px;
     }
@@ -976,7 +979,7 @@ input[type=number] {
 	.minus-operator {
 		height: 42px;
 		width: 40px;
-    }
+    }*/
 }
 @media only screen and (min-width: 370px) {
     #myForm input[type=number] {
@@ -1029,6 +1032,31 @@ input[type=number] {
     .sums-main {
         width: 95%;
     }
+	.numboxes {
+	padding: 10px 0;
+/*	flex-basis: 15%;*/
+	height: 20px;
+	width: 37px;
+	margin: 0 auto;
+}
+.operator {	
+	padding: 10px 0;
+/*	flex-basis: 14%;*/
+	font-size: 18px;
+	height: 20px;
+	width: 37px;
+	margin: 0 auto;
+}
+.ansboxes {
+	height: 38px;
+	font-size: 22px;
+	width: 37px;
+	margin: 0 auto;
+}
+.tickboxes {
+	width: 20px;
+	margin: 0 0 0 8px;
+}
     #myForm input[type=number] {
 	    padding-left: 10px;
     }
