@@ -46,9 +46,6 @@ color: #fff;
 	padding: 0;
 	margin: 30px auto 20px;
 }
-#index-home h2 {
-	font-size: 45px;
-}
 nav h2 {
 	font-family: "Harry-P", Helvetica;	
 	display: inline-block;
@@ -61,6 +58,7 @@ nav h2 {
 }
 #index-container h2 {
 	color: #292929;
+	font-size: 45px;
 }
 h3 {
 	font-family: Helvetica, "sans-serif";
