@@ -267,6 +267,10 @@ footer li {
 	font-size: 22px;
 	width: 35px;
 }
+.tickboxes {
+	width: 20px;
+	margin: 0 0 0 5px;
+}
 .tick {
 	height: 9px;
     width: 4px;
